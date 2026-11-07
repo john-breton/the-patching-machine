@@ -32,3 +32,5 @@ Every patch in this repository was produced and checked this way:
 
 | Package | CVE | Severity | Patched version | Verdict |
 |---|---|---|---|---|
+| x264 | [CVE-2025-25467](x264/CVE-2025-25467/) | Critical 9.8 (CISA-ADP); technically a 166-byte memory leak per failed encoder open | noble 2:0.164.3108+git31e19f9-1; applies to jammy, resolute, devel and upstream master | Approved, round 1, confidence high (generator: Claude Mythos) |
+| pytorch | [CVE-2025-4287](pytorch/CVE-2025-4287/) | Medium 4.8 | 2.14.1; applies to 2.13.0, context-only backport to 2.3.0 and 2.8.0 to 2.12.1 | Approved, round 1, confidence high (generator: Claude Opus 5.5) |
